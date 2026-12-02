@@ -1,0 +1,40 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f1f5f9;
+  color: #1e293b;
+}
+
+button,
+input,
+select {
+  font-family: inherit;
+}
+
+button:hover {
+  opacity: 0.85;
+}
+
+a:hover {
+  color: #38bdf8;
+}
+
+form h2 {
+  margin-bottom: 15px;
+}
+
+form p {
+  margin-bottom: 15px;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  text-align: left;
+}
